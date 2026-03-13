@@ -1,0 +1,17 @@
+## Screenshots
+
+### Docker Container Running
+
+![Docker Container](screenshots/docker-running.png)
+
+---
+
+### Kubernetes Pods Running
+
+![Kubernetes Pods](screenshots/kubernetes-pods.png)
+
+---
+
+### Application Running in Browser
+
+![Browser Output](screenshots/browser-output.png)
